@@ -1,0 +1,104 @@
+<!-- dashboard.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Account icon for opening the "My Courses" menu -->
+  <div class="account-icon" onclick="toggleMyCourses()">👤</div>
+  <div class="account-menu" id="myCoursesPanel"></div>
+
+  <h1>Our Courses</h1>
+  <div id="courseContainer" class="centered"></div>
+
+  <script src="script.js"></script>
+  <script>
+    // Fetch the list of courses from the server
+    fetch('/api/courses')
+      .then(response => response.json())
+      .then(courses => {
+        const courseContainer = document.getElementById('courseContainer');
+        courseContainer.innerHTML = ''; // Clear any existing content
+
+        // Generate course cards dynamically
+        courses.forEach(course => {
+          const courseCard = document.createElement('div');
+          courseCard.classList.add('course-card');
+          
+          courseCard.innerHTML = `
+            <img src="${course.image}" alt="${course.title}" />
+            <h3>${course.title}</h3>
+            <p>${course.description}</p>
+            <p>Price: $${course.price}</p>
+            <p>Rating: ${course.rating} ★</p>
+            <button onclick="buyCourse('${course.title}', ${course.price}, '${course.image}', '${course.description}', ${course.rating})">Buy Now</button>
+          `;
+
+          courseContainer.appendChild(courseCard);
+        });
+      })
+      .catch(err => console.error('Error fetching courses:', err));
+
+    // Function to handle course purchase and add to My Courses
+    function buyCourse(title, price, image, description, rating) {
+      const courseData = {
+        title,
+        price,
+        image,
+        description,
+        rating
+      };
+
+      fetch('/buy-course', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(courseData),
+      })
+      .then(response => response.json())
+      .then(data => {
+        alert(data.message); // Show success message
+        console.log('Course purchased:', data);
+        updateMyCourses(); // Update the "My Courses" list
+      })
+      .catch(err => {
+        console.error('Error purchasing course:', err);
+        alert('There was an error purchasing the course.');
+      });
+    }
+
+    // Update the "My Courses" section after purchase
+    function updateMyCourses() {
+      fetch('/api/my-courses')
+        .then(response => response.json())
+        .then(courses => {
+          const myCoursesPanel = document.getElementById('myCoursesPanel');
+          myCoursesPanel.innerHTML = ''; // Clear current courses
+          
+          // Display only the course name and price (no image)
+          courses.forEach(course => {
+            const courseDiv = document.createElement('div');
+            courseDiv.classList.add('my-course');
+            courseDiv.innerHTML = `
+              <h4>${course.title}</h4> <!-- Display only course name -->
+              <p>Price: $${course.price}</p>
+            `;
+            myCoursesPanel.appendChild(courseDiv);
+          });
+        })
+        .catch(err => console.error('Error fetching my courses:', err));
+    }
+
+    // Toggle the "My Courses" menu (you can add your swipe effect here)
+    function toggleMyCourses() {
+      const myCoursesPanel = document.getElementById('myCoursesPanel');
+      myCoursesPanel.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

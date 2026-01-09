@@ -1,0 +1,30 @@
+[
+    {
+        "title": "Web Development",
+        "description": "Learn HTML, CSS, JavaScript to build websites.",
+        "price": "49",
+        "rating": "4.5",
+        "image": "images/course1.jpg"
+    },
+    {
+        "title": "Python for Beginners",
+        "description": "Master Python programming from scratch.",
+        "price": "39",
+        "rating": "4.7",
+        "image": "images/course2.jpg"
+    },
+    {
+        "title": "Data Science",
+        "description": "Intro to data analysis and machine learning.",
+        "price": "59",
+        "rating": "4.6",
+        "image": "images/course3.jpg"
+    },
+    {
+        "title": "React JS",
+        "description": "Build powerful front-end apps with React.",
+        "price": "45",
+        "rating": "4.4",
+        "image": "images/course4.jpg"
+    }
+]

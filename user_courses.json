@@ -1,0 +1,178 @@
+[
+  {
+    "userId": 1746714381446,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "images/course1.jpg"
+  },
+  {
+    "userId": 1746714381446,
+    "title": "Python for Beginners",
+    "description": "Master Python programming from scratch.",
+    "price": "39",
+    "rating": "4.7",
+    "image": "images/course2.jpg"
+  },
+  {
+    "userId": 1746720393700,
+    "title": "React JS",
+    "description": "Build powerful front-end apps with React.",
+    "price": "45",
+    "rating": "4.4",
+    "image": "images/course4.jpg"
+  },
+  {
+    "userId": 1746720851366,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "images/course1.jpg"
+  },
+  {
+    "userId": 1746714381446,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "images/course1.jpg"
+  },
+  {
+    "userId": 1746714381446,
+    "title": "React JS",
+    "description": "Build powerful front-end apps with React.",
+    "price": "45",
+    "rating": "4.4",
+    "image": "images/course4.jpg"
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "images/course1.jpg"
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "public/images/course1.jpg"
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Web Development",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "price": "49",
+    "rating": "4.5",
+    "image": "images/course1.jpg"
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Web Development",
+    "price": 49,
+    "image": "images/course1.jpg",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "rating": 4.5
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Data Science",
+    "price": 59,
+    "image": "images/course3.jpg",
+    "description": "Intro to data analysis and machine learning.",
+    "rating": 4.6
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Python for Beginners",
+    "price": 39,
+    "image": "images/course2.jpg",
+    "description": "Master Python programming from scratch.",
+    "rating": 4.7
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Data Science",
+    "price": 59,
+    "image": "images/course3.jpg",
+    "description": "Intro to data analysis and machine learning.",
+    "rating": 4.6
+  },
+  {
+    "userId": 1746720393700,
+    "title": "React JS",
+    "price": 45,
+    "image": "images/course4.jpg",
+    "description": "Build powerful front-end apps with React.",
+    "rating": 4.4
+  },
+  {
+    "userId": 1746720393700,
+    "title": "Python for Beginners",
+    "price": 39,
+    "image": "images/course2.jpg",
+    "description": "Master Python programming from scratch.",
+    "rating": 4.7
+  },
+  {
+    "userId": 1746777914122,
+    "title": "Web Development",
+    "price": 49,
+    "image": "images/course1.jpg",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "rating": 4.5
+  },
+  {
+    "userId": 1746777914122,
+    "title": "Python for Beginners",
+    "price": 39,
+    "image": "images/course2.jpg",
+    "description": "Master Python programming from scratch.",
+    "rating": 4.7
+  },
+  {
+    "userId": 1746777914122,
+    "title": "Data Science",
+    "price": 59,
+    "image": "images/course3.jpg",
+    "description": "Intro to data analysis and machine learning.",
+    "rating": 4.6
+  },
+  {
+    "userId": 1746777914122,
+    "title": "Web Development",
+    "price": 49,
+    "image": "images/course1.jpg",
+    "description": "Learn HTML, CSS, JavaScript to build websites.",
+    "rating": 4.5
+  },
+  {
+    "userId": 1746777914122,
+    "title": "Python for Beginners",
+    "price": 39,
+    "image": "images/course2.jpg",
+    "description": "Master Python programming from scratch.",
+    "rating": 4.7
+  },
+  {
+    "userId": 1746778152522,
+    "title": "React JS",
+    "price": 45,
+    "image": "images/course4.jpg",
+    "description": "Build powerful front-end apps with React.",
+    "rating": 4.4
+  },
+  {
+    "userId": 1746778152522,
+    "title": "Data Science",
+    "price": 59,
+    "image": "images/course3.jpg",
+    "description": "Intro to data analysis and machine learning.",
+    "rating": 4.6
+  }
+]
